@@ -2,7 +2,7 @@
 
 A practical guide to running programs and projects from first idea to final close-out. It lists what happens in each phase, what each step needs before it can start, what it produces, and who owns it. It's intended for Technical Program Managers but is useful for anyone leading a complex cross-functional initiative.
 
-The table below is the whole playbook, in the order the work happens, one phase after another. Each row says what happens, what it needs, what it produces, who owns it and how much it matters. The questions to answer before leaving each phase, and the details behind several rows, are in [Reference](#reference).
+The table below is the whole playbook, in the order the work happens: initiate, plan, execute, monitor and follow up, then close. Each row says what happens, what it needs, what it produces, who owns it and how much it matters. The questions to answer before leaving each phase, and the details behind several rows, are in [Reference](#reference).
 
 ---
 

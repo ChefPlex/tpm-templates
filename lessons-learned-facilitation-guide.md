@@ -146,6 +146,8 @@ Within one week of the session, produce:
 
 The summary goes into the close-out report and into whatever knowledge management system the organization uses. If the organization doesn't have a knowledge management system for this kind of institutional learning, that's itself a lesson worth documenting.
 
+Follow up on the action items after the program closes. Bring them to the next leadership or portfolio review until each one is done or deliberately dropped.
+
 ---
 
 ## Common Facilitation Failures and How to Avoid Them

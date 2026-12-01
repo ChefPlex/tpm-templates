@@ -188,6 +188,10 @@ Status reports, steering decks and portfolio roll-ups are in [program-reporting-
 
 Good reporting doesn't make a program look better than it is. It makes the actual state of the program easier to understand.
 
+### Closing a program
+
+Use the [Program Close-Out Report Template](program-close-out-report-template.md) and the [Lessons Learned Facilitation Guide](lessons-learned-facilitation-guide.md). Check the delivered work against the charter's Definition of Done, hand it to the team that will run it, and hold the retrospective before the team disperses.
+
 ### Joining a program already in motion
 
 Start with the [Program Phases Playbook](program-phases-playbook.md).

@@ -192,6 +192,8 @@ It doesn't resolve in a week, and any guide that promises otherwise is selling s
 
 That last one is the actual deliverable, and it's worth being specific about what it means. A team that people did not want to work with becomes a team people describe as successful. Nothing about the engineers changed. What changed is that they were asked for an amount of work they could actually do, and then everyone could see them do it.
 
+When the six questions in the check below get the same answers for several sprints in a row, close the recovery. Hand the view and the cadence to whoever owns the work day to day, and write down what broke and what fixed it, so the next team can start from it.
+
 ---
 
 ## The check, at any point
